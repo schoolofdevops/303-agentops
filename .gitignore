@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# Node / Docusaurus
+node_modules/
+.docusaurus/
+build/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# GSD planning working dirs
+.planning/inbox/
+.planning/research/cache/
+
+# Local secrets (never commit)
+*.env
+.env.*
+!.env.example
